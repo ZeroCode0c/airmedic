@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ico binary
+*.svg text
+
+# Fixtures keep the exact bytes the tools print (Windows output is CRLF).
+**/testdata/** -text

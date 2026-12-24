@@ -1,0 +1,41 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - uses: actions/setup-node@v4
+        if: matrix.os == 'ubuntu-latest'
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Full check (format, vet for 3 OSes, race tests, dashboard, build)
+        if: matrix.os == 'ubuntu-latest'
+        run: make check
+      - name: Smoke test
+        if: matrix.os == 'ubuntu-latest'
+        run: ./bin/airmedic --no-lang-prompt --help && ./bin/airmedic --version
+      - name: Tests
+        if: matrix.os != 'ubuntu-latest'
+        run: go test ./...
+      - name: Build (placeholder dashboard)
+        if: matrix.os != 'ubuntu-latest'
+        run: go build ./cmd/airmedic

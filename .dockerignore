@@ -1,0 +1,8 @@
+web/node_modules
+web/dist
+bin
+dist
+.git
+*.md
+diagnostico*.txt
+.env

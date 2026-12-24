@@ -1,0 +1,6 @@
+Configuración IP de Windows
+
+   Servidores DNS. . . . . . . . . . . . . . : 192.168.1.1
+                                       8.8.8.8
+   NetBIOS sobre TCP/IP. . . . . . . . . . . : habilitado
+   Puerta de enlace predeterminada . . . . . : 192.168.1.254

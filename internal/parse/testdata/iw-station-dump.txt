@@ -1,0 +1,13 @@
+Station aa:bb:cc:dd:ee:ff (on wlan0)
+	inactive time:	0 ms
+	rx bytes:	3203830362
+	rx packets:	3348576
+	tx bytes:	5007256212
+	tx packets:	2959980
+	tx retries:	1200
+	tx failed:	3
+	signal:  	-67 [-67] dBm
+	signal avg:	-65 [-65] dBm
+	beacon signal avg:	-56 dBm
+	tx bitrate:	433.3 MBit/s VHT-MCS 9 80MHz short GI VHT-NSS 1
+	rx bitrate:	325.0 MBit/s VHT-MCS 7 80MHz short GI VHT-NSS 1

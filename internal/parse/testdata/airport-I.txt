@@ -1,0 +1,15 @@
+     agrCtlRSSI: -58
+     agrExtRSSI: 0
+    agrCtlNoise: -92
+    agrExtNoise: 0
+          state: running
+        op mode: station
+     lastTxRate: 585
+        maxRate: 867
+lastAssocStatus: 0
+    802.11 auth: open
+      link auth: wpa2-psk
+          BSSID: 2:0:0:0:0:1
+           SSID: HomeNet
+            MCS: 7
+        channel: 149,80

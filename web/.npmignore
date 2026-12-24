@@ -1,0 +1,3 @@
+# npm would otherwise use web/.gitignore and leave the built dashboard
+# (web/dist) out of the package; package.json "files" decides what ships.
+node_modules

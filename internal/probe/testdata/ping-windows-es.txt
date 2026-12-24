@@ -1,0 +1,11 @@
+
+Haciendo ping a 1.1.1.1 con 32 bytes de datos:
+Respuesta desde 1.1.1.1: bytes=32 tiempo=3ms TTL=57
+Respuesta desde 1.1.1.1: bytes=32 tiempo=9ms TTL=57
+Tiempo de espera agotado para esta solicitud.
+
+Estadísticas de ping para 1.1.1.1:
+    Paquetes: enviados = 3, recibidos = 2, perdidos = 1
+    (33% perdidos),
+Tiempos aproximados de ida y vuelta en milisegundos:
+    Mínimo = 3ms, Máximo = 9ms, Media = 5ms

@@ -1,0 +1,6 @@
+
+Configuración de seguridad
+--------------------------
+    Autenticación          : WPA2-Personal
+    Clave de seguridad     : Presente
+    Contenido de la clave  : s3cr3t;pass

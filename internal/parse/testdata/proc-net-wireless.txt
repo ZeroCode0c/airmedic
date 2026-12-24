@@ -1,0 +1,3 @@
+Inter-| sta-|   Quality        |   Discarded packets               | Missed | WE
+ face | tus | link level noise |  nwid  crypt   frag  retry   misc | beacon | 22
+wlp13s0f3u1i2: 0000   53.  -57.  -256        0      0      0      0      0        0

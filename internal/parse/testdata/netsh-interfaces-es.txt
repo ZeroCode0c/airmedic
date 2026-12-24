@@ -1,0 +1,16 @@
+
+Hay 1 interfaz en el sistema:
+
+    Nombre                 : Wi-Fi
+    Descripción            : Intel(R) Wi-Fi 6 AX201 160MHz
+    Estado                 : conectado
+    SSID                   : CasaNet
+    BSSID                  : 02:00:00:00:00:02
+    Tipo de red            : Infraestructura
+    Tipo de radio          : 802.11ac
+    Autenticación          : WPA2-Personal
+    Cifrado                : CCMP
+    Banda                  : 2,4 GHz
+    Canal                  : 6
+    Señal                  : 60%
+    Perfil                 : CasaNet

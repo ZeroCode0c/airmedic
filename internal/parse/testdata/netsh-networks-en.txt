@@ -1,0 +1,23 @@
+
+Interface name : Wi-Fi
+There are 2 networks currently visible.
+
+SSID 1 : HomeNet
+    Network type            : Infrastructure
+    Authentication          : WPA2-Personal
+    Encryption              : CCMP
+    BSSID 1                 : 02:00:00:00:00:01
+         Signal             : 84%
+         Radio type         : 802.11ax
+         Band               : 5 GHz
+         Channel            : 36
+    BSSID 2                 : 02:00:00:00:00:03
+         Signal             : 30%
+         Radio type         : 802.11n
+         Channel            : 1
+
+SSID 2 : Neighbour
+    Network type            : Infrastructure
+    BSSID 1                 : 02:00:00:00:00:04
+         Signal             : 50%
+         Channel            : 36
