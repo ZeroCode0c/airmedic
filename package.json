@@ -48,7 +48,7 @@
   "devDependencies": {
     "@types/node": "^22.10.0",
     "@types/qrcode-terminal": "^0.12.2",
-    "fast-check": "^3.23.2",
+    "fast-check": "^5.0.1",
     "playwright": "^1.58.2",
     "tsx": "^4.19.0",
     "typescript": "^5.7.0",
