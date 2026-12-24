@@ -49,8 +49,8 @@
     "@types/node": "^22.10.0",
     "@types/qrcode-terminal": "^0.12.2",
     "fast-check": "^3.23.2",
-    "playwright": "^1.58.2",
-    "tsx": "^4.19.0",
+    "playwright": "^1.66.1",
+    "tsx": "^4.23.16",
     "typescript": "^5.7.0",
     "vitest": "^2.1.0"
   },
