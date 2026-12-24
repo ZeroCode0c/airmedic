@@ -1,0 +1,15 @@
+services:
+  airmedic-monitor:
+    build: .
+    container_name: airmedic-monitor
+    # Host networking so the monitor sees the host's traffic. `ports:` does not
+    # apply in this mode; the dashboard is on the host's 127.0.0.1:3142.
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - airmedic-data:/root/.airmedic
+
+volumes:
+  airmedic-data:

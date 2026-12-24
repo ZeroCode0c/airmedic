@@ -1,0 +1,13 @@
+node_modules/
+dist/
+web/dist/
+coverage/
+.superpowers/
+*.tgz
+.env
+.env.*
+diagnostico*.txt
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/settings.json

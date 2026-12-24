@@ -1,0 +1,68 @@
+{
+  "name": "airmedic",
+  "version": "1.0.0",
+  "description": "Developer CLI for diagnosing, inspecting, monitoring and sharing Wi-Fi \u2014 with a local, token-protected dashboard",
+  "type": "module",
+  "bin": {
+    "airmedic": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "npm run build:web && tsc",
+    "build:web": "cd web && npm install && npm run build",
+    "dev": "tsx src/index.ts",
+    "dev:web": "cd web && npm run dev",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "wifi",
+    "network",
+    "cli",
+    "diagnostics",
+    "developer-tools",
+    "qrcode",
+    "dns",
+    "speedtest"
+  ],
+  "author": "ZeroCode0c",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "web/dist",
+    "i18n"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "clipboardy": "^4.0.0",
+    "commander": "^12.1.0",
+    "execa": "^9.5.2",
+    "ora": "^8.1.1",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/qrcode-terminal": "^0.12.2",
+    "fast-check": "^3.23.2",
+    "playwright": "^1.58.2",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  },
+  "contributors": [
+    "Tomy Maritano (original author)"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZeroCode0c/airmedic.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ZeroCode0c/airmedic/issues"
+  },
+  "homepage": "https://github.com/ZeroCode0c/airmedic#readme"
+}

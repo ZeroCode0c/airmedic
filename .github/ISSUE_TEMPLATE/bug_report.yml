@@ -1,0 +1,47 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. English or Spanish are both fine.
+        **Do not paste real passwords, SSIDs, MAC addresses or public IPs** — replace them with placeholders.
+  - type: input
+    id: command
+    attributes:
+      label: Command
+      placeholder: airmedic doctor
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output (redacted)
+      render: text
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Linux, macOS, Windows]
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: OS version, Node version and airmedic version
+      placeholder: Ubuntu 24.04, Node 22.11, airmedic 1.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: tools
+    attributes:
+      label: Raw tool output (optional, redacted)
+      description: "Linux: `nmcli -t -f IN-USE,SSID,SIGNAL,CHAN,FREQ,SECURITY dev wifi list`. Windows: `netsh wlan show interfaces`. macOS: `system_profiler SPAirPortDataType`."
+      render: text
