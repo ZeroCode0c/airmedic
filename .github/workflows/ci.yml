@@ -43,7 +43,10 @@ jobs:
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: package-lock.json
+          cache-dependency-path: |
+            package-lock.json
+            web/package-lock.json
       - run: npm ci
+      - run: npm --prefix web ci
       - run: npx tsc --noEmit
       - run: npx vitest run

@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeAll, afterAll } from 'vitest';
 import { mkdtempSync, writeFileSync, mkdirSync, rmSync } from 'fs';
-import { join } from 'path';
+import { join, resolve } from 'path';
 import { tmpdir } from 'os';
 import { request } from 'http';
 import type { AddressInfo } from 'net';
@@ -77,10 +77,10 @@ afterAll(() => {
 
 describe('resolveStatic', () => {
   it('stays inside the root', () => {
-    expect(resolveStatic('/srv/www', '/index.html')).toBe('/srv/www/index.html');
+    expect(resolveStatic('/srv/www', '/index.html')).toBe(resolve('/srv/www/index.html'));
     expect(resolveStatic('/srv/www', '/../../etc/passwd')).toBeNull();
     expect(resolveStatic('/srv/www', '/%2e%2e/%2e%2e/etc/passwd')).toBeNull();
-    expect(resolveStatic('/srv/www', '/a/../b.js')).toBe('/srv/www/b.js');
+    expect(resolveStatic('/srv/www', '/a/../b.js')).toBe(resolve('/srv/www/b.js'));
     expect(resolveStatic('/srv/www', '/a/%00')).toBeNull();
     expect(resolveStatic('/srv/www', '/%E0%A4%A')).toBeNull();
   });

@@ -80,7 +80,7 @@ describe('store', () => {
   it('writes private files atomically and reads them back', async () => {
     const now = Date.now();
     await saveHistory({ bandwidth: [{ timestamp: now, downloadMbps: 1, uploadMbps: 2 }], latency: [{ timestamp: now, ms: 3 }], totalRx: 5, totalTx: 6 });
-    expect(statSync(join(dir, 'history.json')).mode & 0o777).toBe(0o600);
+    if (process.platform !== 'win32') expect(statSync(join(dir, 'history.json')).mode & 0o777).toBe(0o600);
     const h = await loadHistory();
     expect(h.bandwidth).toHaveLength(1);
     expect(h.totalTx).toBe(6);

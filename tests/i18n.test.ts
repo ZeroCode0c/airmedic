@@ -117,7 +117,8 @@ describe('language resolution', () => {
     expect(resolve().code).toBe('es');
   });
 
-  it('config file is private', () => {
+  // Windows has no POSIX permission bits.
+  it.skipIf(process.platform === 'win32')('config file is private', () => {
     saveLanguage('es');
     expect(statSync(configFile()).mode & 0o777).toBe(0o600);
   });
